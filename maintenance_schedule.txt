@@ -1,0 +1,3 @@
+vehicle_id, inspection_type, inspection_date
+V001, abcd, 2024-12-31
+V001, None, 2025-02-15

@@ -1,0 +1,13 @@
+11
+order_id, user_id, pickup_address, current_location, delivery_address, parcel_weight, delivery_fee, date, order_status
+ORD0001, C002, Butterworth, Kuala Lumpur, Ipoh, 5.0, 5.05, 2024-11-30, Completed
+ORD0002, C002, Alor Setar, Kuala Lumpur, Kuala Lumpur, 6.0, 24.66, 2024-11-30, Completed
+ORD0003, C002, Ipoh, Kuala Lumpur, Kuala Lumpur, 8.0, 16.72, 2024-12-04, Completed
+ORD0004, C002, Johor Bahru, Kuala Lumpur, Alor Setar, 4.0, 30.36, 2024-12-04, Completed
+ORD0005, C002, Alor Setar, Kuala Lumpur, Kuala Perlis, 9.0, 3.78, 2024-12-11, Completed
+ORD0006, C002, Melacca, Kuala Lumpur, Ipoh, 6.0, 20.22, 2024-12-11, Completed
+ORD0007, C002, Johor Bahru, Kuala Lumpur, Melacca, 8.0, 17.60, 2024-12-17, Completed
+ORD0008, C002, Ipoh, Kuala Lumpur, Melacca, 10.0, 35.40, 2024-12-17, Assigned to delivery
+ORD0009, C008, Alor Setar, Kuala Lumpur, Butterworth, 4.5, 4.54, 2025-01-09, Assigned to delivery
+ORD0010, C008, Kuala Terengganu, Kuala Terengganu, Kuantan, 2.3, 4.78, 2025-01-09, Prepared to delivery
+ORD0011, C009, Kuala Perlis, Kuala Lumpur, Kota Bahru, 100.0, 1067.00, 2025-01-10, Assigned to delivery

@@ -1,0 +1,10 @@
+vehicle_id, vehicle_type, fuel_consumption, distance_traveled, route, loaded_weight, earning, date
+V001, Lorry, 18.12, 906, Route2, 11.00, 29.71, 2024-11-30
+V002, Lorry, 7.30, 730, Route1, 4.00, 30.36, 2024-12-04
+V003, Lorry, 9.06, 906, Route2, 8.00, 16.72, 2024-12-04
+V001, Lorry, 7.30, 730, Route1, 6.00, 20.22, 2024-12-11
+V002, Lorry, 9.06, 906, Route2, 9.00, 3.78, 2024-12-11
+V001, Lorry, 7.30, 730, Route1, 8.00, 17.6, 2024-12-17
+V002, Lorry, 9.06, 906, Route2, 10.0, 35.4, 2024-12-17
+V001, Lorry, None, None, Route2, 4.50, 4.54, 2025-01-09
+V002, Lorry, None, None, Route2, 100.00, 1067.0, 2025-01-10

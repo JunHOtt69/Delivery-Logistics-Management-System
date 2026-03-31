@@ -1,0 +1,9 @@
+8
+vehicle_id, vehicle_type, mileage, next_maintenance_mileage, last_maintenance_date, status, problem
+V001, Lorry, 20636, 30000, 2024-10-15, Assigned, None
+V002, Lorry, 92436.0, 100000, 2024-12-15, Assigned, Brakes
+V003, Lorry, 169000, 190000, 2024-12-30, Available, None
+V004, Van, 182930, 196000, 2024-10-15, Available, None
+V005, Lorry, 17000, 25000, 2024-10-15, Available, Brakes
+V006, Lorry, 90000, 80000, 2024-06-15, Available, None
+V007, Lorry, 2000, 7000.0, 2025-01-01, Available, None

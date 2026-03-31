@@ -1,0 +1,25 @@
+10
+8
+2
+user_id, username, email, password, fav_colour
+C001, customer, lim123, lim@gmail.com, lim234, blue
+D001, driver, mok, mok@gmail.com, mok123, red
+D002, driver, lee, lee@gmail.com, lee123, purple
+A001, admin, abaan, abaan@gmail.com, abaan123, orange
+C002, customer, lau, lau@gmail.com, lau123, green
+C003, customer, Micheal Johnson, micheal@gmail.com, micheal123, cat
+D003, driver, Keru, keru@gmail.com, keru123, dog
+D004, driver, Bong, bong123@gmail.com, bong123, bomba
+D005, driver, eason, eason123@gmail.com, eason999, indigo
+D006, driver, The Weekday, theweekday666@gmail.com, theweekdayissuck, black
+D007, driver, John Weck, johnyjohny@gmail.com, ilovemydog, blue
+A002, admin, Messi Ronna, messialwayswin@gmail.com, actuallyronnaldoisbetter, pitch
+C004, customer, Kendrick Lama, kendrickveryold@gmail.com, kendrickdrickdrick, cyan
+C005, customer, 1, 1, 1, 1
+D008, driver, bzue, easonmok@yahoo.com, 112233, red
+C006, customer, Mok Yu Sheng, mokyusheng@mail.apu.edu.my, apuisthebest, red
+C006, customer, Eason Mok, easonmok@yahoo.com, 123, red6
+C007, customer, 2, 2, 2, 2
+C008, customer, Banana, nababa@gmail.com, iloveapple, yellow
+C009, customer, ally, ally@yahoo, 12345, b
+C010, customer, lim, a@gmail.com, aaa, blue

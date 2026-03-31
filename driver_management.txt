@@ -1,0 +1,8 @@
+driver_id, vehicle_id, current_location, trip_status, route, last_update_time, assigned_delivery
+D001, None, Kuala Lumpur, None, None, None, None
+D002, None, Kuala Terengganu, None, None, None, None
+D003, V002, Kuala Lumpur, None, 2, None, DIVY009
+D004, None, Kuala Lumpur, None, None, None, None
+D005, None, Kuala Terengganu, None, None, None, None
+D006, None, Kuala Lumpur, None, None, None, None
+D007, None, Kuala Terengganu, None, None, None, None

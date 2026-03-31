@@ -1,0 +1,8 @@
+driver_id, address, driving_license, health, availability
+D001, Kuala Lumpur, 12345, n, Assigned
+D002, Kuala Terengganu, 23456, cough, Available
+D003, Kuala Lumpur, 09876, n, Assigned
+D004, Kuala Lumpur, 23457, easy to get tired, Available
+D005, Kuala Terengganu, 67676, n, Available
+D006, Kuala Lumpur, 87654, n, Available
+D007, Kuala Terengganu, 27892, n, Unavailable
