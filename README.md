@@ -17,6 +17,13 @@ A Python-based console application that simulates a full delivery ecosystem — 
 
 ---
 
+## ⚠️ Project Constraints
+
+- This project was developed using **Python built-in functions only**
+- The use of external libraries (e.g. `pip install`) is **strictly not allowed** as per assignment requirements
+
+---
+
 ## ✨ Features
 
 ### 🔐 Authentication
@@ -45,15 +52,6 @@ A Python-based console application that simulates a full delivery ecosystem — 
 ---
 
 ## 🚀 Getting Started
-
-### Prerequisites
-- Python 3.x — download from [python.org](https://python.org)
-- VS Code (recommended) with the **Python extension** by Microsoft
-
-## ⚠️ Project Constraints
-
-- This project was developed using **Python built-in functions only**
-- The use of external libraries (e.g. `pip install`) is **strictly not allowed** as per assignment requirements
 
 ### Installation
 
