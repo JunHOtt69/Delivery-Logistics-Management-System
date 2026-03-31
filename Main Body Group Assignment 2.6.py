@@ -1,9 +1,5 @@
 #GROUP
 #TP081581, TP08618, TP080029
-import sys
-import io
-sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
-sys.stderr = io.TextIOWrapper(sys.stderr.buffer, encoding='utf-8')
 
 dividing_line = "".ljust(50, "=")
 # Read User's Info
